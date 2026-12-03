@@ -22,8 +22,8 @@
     "spell": "cspell './**/*.js'",
     "test": "mocha ./tests/*.js",
     "build": "yarn format",
-    "predeploy": "yarn test; yarn version --patch",
-    "deploy": "vc --prod",
+    "predeploy": "yarn test && yarn version --patch",
+    "deploy": "git push --follow-tags",
     "open": "open https://mock-x43.vercel.app",
     "sfid": "open https://mock-x43.vercel.app/api/sfid?hex=true"
   },
