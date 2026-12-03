@@ -18,8 +18,8 @@ a simple mock api server built on Vercel...
 
 ## usage
 
-- `yarn`
-- `yarn dev` - _uses vercel dev_
+- `pnpm install`
+- `pnpm dev` - _uses vercel dev_
 
 ```
 ➜  mock-x43 git:(master) ✗ yarn dev
